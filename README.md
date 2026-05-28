@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-CADJ980721HHGSZR01
+CADJ980721HHGSZR01
